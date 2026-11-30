@@ -53,11 +53,7 @@ const headers2 = ["Years", "MGD", "mg/L"];
 // Retrieves JSON for summary-history data and calls upon createTable() function 
 // Returns response with call to createTable() function 
 function getSummaryHistoryData() {
-<<<<<<< HEAD
     return fetch("./static/data/cp_sum_hist_2026.11.30.json")
-=======
-    return fetch(data_source)
->>>>>>> 780684be908d5ae908ca3fed05cb2e3dc8dc51ec
         .then(response => response.json())
         .then(data => {
             return createTable(data.basins)
