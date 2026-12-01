@@ -5,7 +5,7 @@ Place for all filepaths, ready for import across modules
 
 
 // Ensure date matches new files for BOTH time series data and summary-history data 
-const update_date = "2026.11.30";
+const update_date = "2026.12.01";
 
 
 /* ----------------------------------- 
@@ -17,32 +17,32 @@ FILES TIMES SERIES DATA FOR CHLORIDE AND PRODUCTION FOR ALL WELLS PER BASIN
 const basins = [
 	{
 		"name": "Machanao",
-		"data":	"./static/data/CPDBMachanaoDOW2026.11.30.json",
+		"data":	`./static/data/CPDB_Machanao_${update_date}.json`,
 		"color": "#7A8EF5",
 	},
 	{
 		"name": "Upi",
-		"data":	"./static/data/CPDBUpiDOW2026.11.30.json",
+		"data":	`./static/data/CPDB_Upi_${update_date}.json`,
 		"color": "blue",
 	},
 	{
 		"name": "Mangilao",
-		"data":	"./static/data/CPDBMangilaoDOW2026.11.30.json",
+		"data":	`./static/data/CPDB_Mangilao_${update_date}.json`,
 		"color": "red",
 	},
 	{
 		"name": "Finagua'yok",
-		"data": "./static/data/CPDBFinagua'yokDOW2026.11.30.json",
+		"data": `./static/data/CPDB_Finagua'yok_${update_date}.json`,
 		"color": "green",
 	},
 	{
 		"name": "Hagåtña",
-		"data": "./static/data/CPDBHagåtñaDOW2026.11.30.json",
+		"data": `./static/data/CPDB_Hagåtña_${update_date}.json`,
         "color": "#FFAA00",
 	},
 	{
 		"name": "Yigo-Tumon",
-		"data":	"./static/data/CPDBTomhomDOW2026.11.30.json",
+		"data":	`./static/data/CPDB_Tomhom_${update_date}.json`,
         "color": "#73DFFF",
 	},
 ];
