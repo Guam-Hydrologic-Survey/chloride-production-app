@@ -4,7 +4,6 @@ LMap.js
 
 // components 
 import { BaseLayers } from "./BaseLayers.js";
-import { basins } from "./Basins.js";
 import { getIcon, checkLastValue } from "./CustomIcon.js";
 import { MarkerPopup } from "./MarkerPopup.js";
 // import { CustomOverlay } from "./CustomOverlay.js";
@@ -12,6 +11,9 @@ import { Stats } from "./Stats.js";
 import { Plot } from "./Plot.js";
 import { chlorideToggleBtns, productionToggleBtns, layersResetBtnId, layersRemoveBtnId } from "./Legend_v3.js";
 import { TitleCard } from "./TitleCard.js";
+
+// data source
+import { basins } from "../utils/dataSource.js";
 
 export function LMap(element) {
     // Center of Guam
