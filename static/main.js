@@ -452,32 +452,32 @@ map.addControl(searchControl);
 const basins = [
 	{
 		"name": "Machanao",
-		"data":	"./static/data/CPDBMachanaoDOW2026.11.30.json",
+		"data":	"./static/data/CPDB_Machanao_2026.12.01.json",
 		"color": "#7A8EF5",
 	},
 	{
 		"name": "Upi",
-		"data":	"./static/data/CPDBUpiDOW2026.11.30.json",
+		"data":	"./static/data/CPDB_Upi_2026.12.01.json",
 		"color": "blue",
 	},
 	{
 		"name": "Mangilao",
-		"data":	"./static/data/CPDBMangilaoDOW2026.11.30.json",
+		"data":	"./static/data/CPDB_Mangilao_2026.12.01.json",
 		"color": "red",
 	},
 	{
 		"name": "Finagua'yok",
-		"data": "./static/data/CPDBFinagua'yokDOW2026.11.30.json",
+		"data": "./static/data/CPDB_Finagua'yok_2026.12.01.json",
 		"color": "green",
 	},
 	{
 		"name": "Hagåtña",
-		"data": "./static/data/CPDBHagåtñaDOW2026.11.30.json",
+		"data": "./static/data/CPDB_Hagåtña_2026.12.01.json",
         "color": "#FFAA00",
 	},
 	{
 		"name": "Yigo-Tumon",
-		"data":	"./static/data/CPDBTomhomDOW2026.11.30.json",
+		"data":	"./static/data/CPDB_Yigo-Tumon_2026.12.01.json",
         "color": "#73DFFF",
 	},
 ];
