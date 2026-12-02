@@ -6,9 +6,9 @@ Description: An updated version of the summary table, which fetches the JSON for
 // utils 
 import { roundDec } from "../utils/roundDec.js";
 
-const update_date = "2026.11.12"
+// data source 
+import {sum_hist_path } from "../utils/dataSource.js";
 
-const data_source = `./static/data/cp_sum_hist_${update_date}.json`;
  
 // TODO - testing stage only, to be configured when data is ready (pending confirmation of numbers)
 // TODO - add units for production values in cells 
@@ -53,7 +53,7 @@ const headers2 = ["Years", "MGD", "mg/L"];
 // Retrieves JSON for summary-history data and calls upon createTable() function 
 // Returns response with call to createTable() function 
 function getSummaryHistoryData() {
-    return fetch(data_source)
+    return fetch(sum_hist_path)
         .then(response => response.json())
         .then(data => {
             return createTable(data.basins)
@@ -134,11 +134,29 @@ function tableBodySummary(basins) {
 function tableBodyHistory(basinsHistory) {
     let tb = ``;
     for (let i = 0; i < basinsHistory.years.length; i++) {
+
+        let prod = basinsHistory.prod[i];
+        let pwac = basinsHistory.pwacYears[i];
+
+        // check null values for prod
+        if (prod == null) {
+            prod = "---";
+        } else {
+            roundDec(prod)
+        }
+
+        // check null values for chloride
+        if (pwac == null) {
+            pwac = "---";
+        } else {
+            roundDec(pwac)
+        }
+
         let tr = /*html*/ `
         <tr>
             <th scope="row">${basinsHistory.years[i]}</th>
-            <td>${roundDec(basinsHistory.prod[i])}</td>
-            <td>${roundDec(basinsHistory.pwacYears[i])}</td>
+            <td>${roundDec(prod)}</td>
+            <td>${roundDec(pwac)}</td>
         </tr>
         `;
         tb += tr;
