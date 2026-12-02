@@ -134,11 +134,29 @@ function tableBodySummary(basins) {
 function tableBodyHistory(basinsHistory) {
     let tb = ``;
     for (let i = 0; i < basinsHistory.years.length; i++) {
+
+        let prod = basinsHistory.prod[i];
+        let pwac = basinsHistory.pwacYears[i];
+
+        // check null values for prod
+        if (prod == null) {
+            prod = "---";
+        } else {
+            roundDec(prod)
+        }
+
+        // check null values for chloride
+        if (pwac == null) {
+            pwac = "---";
+        } else {
+            roundDec(pwac)
+        }
+
         let tr = /*html*/ `
         <tr>
             <th scope="row">${basinsHistory.years[i]}</th>
-            <td>${roundDec(basinsHistory.prod[i])}</td>
-            <td>${roundDec(basinsHistory.pwacYears[i])}</td>
+            <td>${roundDec(prod)}</td>
+            <td>${roundDec(pwac)}</td>
         </tr>
         `;
         tb += tr;
